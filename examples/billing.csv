@@ -1,0 +1,7 @@
+date,provider,service,currency,cost
+2026-01-03,Example Cloud,Compute,USD,24.50
+2026-01-09,Example Cloud,Storage,USD,8.25
+2026-01-17,Example Cloud,Compute,USD,12.00
+2026-01-22,Sample Hosting,Database,EUR,14.90
+2026-02-02,Example Cloud,Storage,USD,9.10
+2026-02-14,Sample Hosting,Database,EUR,15.20
